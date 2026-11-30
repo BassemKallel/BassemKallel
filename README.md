@@ -1,99 +1,57 @@
-<div align="center">
-  
-  <!-- ANIMATION DE BIENVENUE -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3500&pause=1000&color=00D2FF&center=true&vCenter=true&width=750&lines=Hi+there%2C+I'm+Bassem+Kallel;AI+Engineer+%26+MLOps+Architect;LLMs%2C+Fine-Tuning%2C+RAG+%26+Vector+DBs" alt="Typing SVG" />
+## Delivery pipeline
 
-  <p align="center">
-    <strong>🚀 Concevoir des systèmes d'IA de pointe : du Fine-Tuning de LLMs aux architectures RAG robustes et pipelines MLOps.</strong>
-  </p>
-
-  <!-- LIENS SOCIAUX -->
-  <p align="center">
-    <a href="https://www.linkedin.com/in/bassem-kallel-91b7311aa/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-    <a href="mailto:kallel.bassem@bizerte.r-iset.tn"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  </p>
-</div>
-
----
-
-## 🧑‍💻 À Propos De Moi
-
-Diplômé en **Développement des Systèmes d'Information (DSI)** à l'ISET Bizerte, je suis un **Etudiant** passionné par l'écosystème de l'IA générative moderne. Mon expertise et mes intérêts se concentrent sur le cycle de vie complet des modèles : du **Fine-Tuning avancé**, à l'implémentation d'architectures **RAG (Retrieval-Augmented Generation)** basées sur des **Vector Databases**, jusqu'à l'industrialisation via le **MLOps**.
-
-Fort de **3 stages techniques** et d'une expérience de leadership en tant que **Project Manager chez Enactus ISET Bizerte**, je combine des compétences algorithmiques avancées en Deep Learning avec une maîtrise rigoureuse du développement Back-End pour concevoir des applications d'IA intelligentes, scalables et prêtes pour la production.
-
-- 🌍 Basé en **Tunisie**
-- ⚙️ Mes focus majeurs : **Fine-tuning de LLMs, optimisation de systèmes RAG, gestion des bases de données vectorielles et automatisation MLOps.**
-- 🤝 Open pour : **Collaborations sur des projets IA innovants, opportunités en tant qu'AI Engineer, et consulting.**
-
----
-
-## 🏆 Faits Marquants & Projet de Fin d'Études (PFE)
-
-Mon projet de fin d'études a consisté à concevoir et industrialiser un écosystème d'IA complexe de bout en bout :
-
-* 🤖 **Fine-Tuning de Modèles NLP :** Fine-tuning réussi de deux architectures transformers, **TunBERT** et **GLiNER**, hautement adaptées aux spécificités du dialecte tunisien, atteignant une **précision (Accuracy) de 91%** sur les deux modèles.
-* 👁️ **Vision AI & Multimodalité :** Alignement texte/image grâce à l'intégration du modèle de pointe **CLIP (OpenAI)** pour des capacités de recherche sémantique visuelle.
-* 🔄 **Pipeline MLOps Industriel :** Création d'une pipeline MLOps complète pour automatiser et monitorer le cycle de vie des modèles, de la préparation des datasets au déploiement des services d'IA.
-* 🗄️ **Data Engineering pour l'IA :** Traitement, nettoyage et labellisation rigoureuse d'un corpus massif de **1 Million de lignes** de données textuelles complexes.
-
----
-
-## 🛠️ Mon Écosystème Technique
-
-### 🤖 Core Intelligence Artificielle & Générative
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/LLMs_%26_Fine--Tuning-🧠_Deep_Learning-blue?style=flat-square" alt="LLMs" />
-  <img src="https://img.shields.io/badge/RAG_Architectures-📚_GenAI-green?style=flat-square" alt="RAG" />
-  <img src="https://img.shields.io/badge/Vector_DBs_(Chroma%2FMilvus)-⚡_VectorSearch-red?style=flat-square" alt="Vector DB" />
-  <img src="https://img.shields.io/badge/MLOps_Pipelines-🔄_Industrialisation-orange?style=flat-square" alt="MLOps" />
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=bassemkallel"><img src="https://www.gitskins.com/api/section/hero?username=bassemkallel&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F147286522%3Fu%3Ddd1b5b81f53ed85666e9bf45ac87c9a0d2305cf6%26v%3D4" alt="bassemkallel hero visual" /></a>
 </p>
 
-### 🌐 Ingénierie Back-End & API Development
-<p align="left">
-  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/Java_OOP-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+**Bassem Kallel** · Frontend or full-stack engineer
+
+## Operating principles
+
+<pre><code>ROLE        = Frontend or full-stack engineer
+LOCATION    = remote
+PUBLIC_REPOS = 25
+COMMUNITY   = 2 followers</code></pre>
+
+Building useful things and learning in public.
+
+## Uptime in motion
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=bassemkallel&theme=github-dark" alt="bassemkallel contribution activity" />
 </p>
 
-### 🎨 Interfaces Utilisateurs & Conception
-<p align="left">
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular" />
-  <img src="https://img.shields.io/badge/UML_%2F_Conception-Design-blueviolet?style=flat-square" alt="UML" />
+## Service signals
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=bassemkallel&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F147286522%3Fu%3Ddd1b5b81f53ed85666e9bf45ac87c9a0d2305cf6%26v%3D4" alt="bassemkallel stats visual" />
 </p>
 
----
+<p><code>1,187 contributions</code> · <code>0 day streak</code></p>
 
-## 📊 Tableau de Bord de Contributions & Métriques
+## Infrastructure shipped
 
-<div align="center">
-  <!-- BADGES DE MÉTRIQUES DIRECTES -->
-  <img src="https://img.shields.io/github/followers/BassemKallel?label=Followers&style=for-the-badge&color=00D2FF" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/BassemKallel?label=Total%20Stars&style=for-the-badge&color=blueviolet" alt="Total Stars" />
-  <img src="https://img.shields.io/github/repo-count/BassemKallel?label=Repositories&style=for-the-badge&color=39FF14" alt="Repositories Count" />
+- **[Rebbah_AI](https://github.com/BassemKallel/Rebbah_AI)** — Featured public work · ⭐ 0
+- **[Ai-MeetingAssistant](https://github.com/BassemKallel/Ai-MeetingAssistant)** — Featured public work · ⭐ 0
+- **[tiktak-ner-lab](https://github.com/BassemKallel/tiktak-ner-lab)** — Featured public work · ⭐ 0
+- **[tiktak-nlp-lab](https://github.com/BassemKallel/tiktak-nlp-lab)** — Featured public work · ⭐ 0
+- **[EcoKids_App](https://github.com/Rasslenws/EcoKids_App)** — Featured public work · ⭐ 1
+- **[Ticketing](https://github.com/BassemKallel/Ticketing)** — Featured public work · ⭐ 0
 
-  <br/><br/>
-  
-  <!-- GRAPHIQUE D'ACTIVITÉ INTERACTIF ET STABLE -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BassemKallel&theme=tokyonight&area=true" alt="Bassem's Activity Graph" width="100%" />
-</div>
+## Platform toolkit
 
----
+<p><code>bassemkallel@github:~$ toolbox --list</code></p>
 
-## 🤝 Échangeons ensemble !
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=bassemkallel&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F147286522%3Fu%3Ddd1b5b81f53ed85666e9bf45ac87c9a0d2305cf6%26v%3D4" alt="bassemkallel stack visual" />
+</p>
 
-Je suis constamment à la recherche de collaborations stimulantes autour de l'ingénierie algorithmique et de l'IA générative :
-- 💬 **Sujets de prédilection :** Stratégies de Fine-Tuning de LLMs, optimisation de Vector DBs, pipelines MLOps automatisées et orchestration de systèmes RAG avancés.
-- ⚡ **Engagement :** Allier l'excellence technique en IA au leadership de projet pour générer un réel impact (Esprit Enactus !).
+## Keep it moving
 
-<div align="center">
-  <h3>🎯 Innovate, Automate, Scale. 🎯</h3>
-  
-  <!-- COMPTEUR DE VISITES -->
-  <img src="https://komarev.com/ghpvc/?username=BassemKallel&color=00D2FF&style=flat-square" alt="Profile Views" />
-</div>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=bassemkallel&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F147286522%3Fu%3Ddd1b5b81f53ed85666e9bf45ac87c9a0d2305cf6%26v%3D4" alt="bassemkallel social visual" />
+</p>
+
+<a href="https://github.com/bassemkallel">GitHub</a>
+
+<p align="center"><sub>Bassem Kallel · DevOps profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=bassemkallel">GitSkins</a></sub></p>
