@@ -1,58 +1,60 @@
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=bassemkallel"><img src="https://www.gitskins.com/api/section/hero?username=bassemkallel&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F147286522%3Fu%3Ddd1b5b81f53ed85666e9bf45ac87c9a0d2305cf6%26v%3D4" alt="Bassem Kallel hero visual" /></a>
-</p>
-
-# Hi, I'm Bassem Kallel 
-**Backend & AI Agents Developer** · Tunis, Tunisia 
-I build backends and AI agents that ship: multi-agent systems, NLP for Tunisian Arabic, and the APIs that tie them together. IT graduate (ISET Bizerte), now pursuing an engineering degree at **SESAME University** (class of 2029).
-
-## What I'm up to
-
-- **TikTak AI** (end-of-studies project, TikTak PRO, 2026): fine-tuned **TunBERT** (91% accuracy) and **GLiNER** for Tunisian-dialect NLP / NER.
-- **Rebbah AI** (2026): multi-agent conversational platform for e-commerce.
-- Engineering studies at SESAME University.
-- **Looking for a summer internship (July–August 2027)**. Also open to part-time and freelance work.
-
-## Toolkit
-
-| Area | Tech |
-|---|---|
-| Languages | Python (primary), Java |
-| AI / Agents | LangGraph, LangChain, TunBERT, GLiNER, NLP / NER, n8n |
-| Backend | FastAPI, Spring Boot |
-| Frontend | React, Angular, JavaScript |
+<h1 align="center">Bassem Kallel</h1>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=bassemkallel&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F147286522%3Fu%3Ddd1b5b81f53ed85666e9bf45ac87c9a0d2305cf6%26v%3D4" alt="Tech stack" />
+  <b>Backend & AI Agents Developer</b><br/>
+  Tunis, Tunisia
 </p>
 
-## Featured projects
+<p align="center">
+  <a href="https://www.linkedin.com/in/VOTRE-LIEN-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:VOTRE-EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/bassemkallel"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
+
+<br/>
+
+## About
+
+I design and build backends and AI agents: multi-agent systems, NLP for Tunisian Arabic, and the APIs that connect them. I hold a degree in computer science technologies from ISET Bizerte and I am pursuing an engineering degree at SESAME University (class of 2029).
+
+## Current focus
+
+- **TikTak AI** — End-of-studies project at TikTak PRO (2026). Fine-tuned TunBERT (91% accuracy) and GLiNER for Tunisian-dialect NLP and named-entity recognition.
+- **Rebbah AI** — Multi-agent conversational platform for e-commerce (2026).
+- **Availability** — Seeking a summer internship (July–August 2027). Open to part-time and freelance work.
+
+## Selected work
 
 | Project | Description |
-|---|---|
-| [**Rebbah_AI**](https://github.com/BassemKallel/Rebbah_AI) | Multi-agent conversational platform for e-commerce |
-| [**tiktak-ner-lab**](https://github.com/BassemKallel/tiktak-ner-lab) | Named-entity recognition experiments (GLiNER) for TikTak AI |
-| [**tiktak-nlp-lab**](https://github.com/BassemKallel/tiktak-nlp-lab) | NLP lab: TunBERT fine-tuning for Tunisian dialect |
-| [**Ai-MeetingAssistant**](https://github.com/BassemKallel/Ai-MeetingAssistant) | AI assistant for meetings |
-| [**EcoKids_App**](https://github.com/Rasslenws/EcoKids_App) | Educational app (team project) |
-| [**Ticketing**](https://github.com/BassemKallel/Ticketing) | Ticketing application |
+|:--|:--|
+| [Rebbah_AI](https://github.com/BassemKallel/Rebbah_AI) | Multi-agent conversational platform for e-commerce |
+| [tiktak-nlp-lab](https://github.com/BassemKallel/tiktak-nlp-lab) | TunBERT fine-tuning for Tunisian dialect |
+| [tiktak-ner-lab](https://github.com/BassemKallel/tiktak-ner-lab) | Named-entity recognition experiments with GLiNER |
+| [Ai-MeetingAssistant](https://github.com/BassemKallel/Ai-MeetingAssistant) | AI assistant for meetings |
+| [Ticketing](https://github.com/BassemKallel/Ticketing) | Ticketing application |
+| [EcoKids_App](https://github.com/Rasslenws/EcoKids_App) | Educational application (team project) |
 
-## Activity
+## Technologies
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=bassemkallel&theme=github-dark" alt="Contribution activity" />
-</p>
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=bassemkallel&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F147286522%3Fu%3Ddd1b5b81f53ed85666e9bf45ac87c9a0d2305cf6%26v%3D4" alt="GitHub stats" />
-</p>
+**AI & Agents**  
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
-## Let's connect
+**Backend**  
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/VOTRE-LIEN-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Bassem%20Kallel-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/bassemkallel"><img src="https://img.shields.io/badge/GitHub-bassemkallel-181717?logo=github" alt="GitHub" /></a>
-  <a href="mailto:VOTRE-EMAIL"><img src="https://img.shields.io/badge/Email-Contact-EA4335?logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+**Frontend**  
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+
+<br/>
 
 <p align="center"><sub>Building useful things and learning in public.</sub></p>
