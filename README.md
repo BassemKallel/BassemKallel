@@ -20,14 +20,14 @@ I design and build backends and AI agents: multi-agent systems, NLP for Tunisian
 ## Current focus
 
 - **TikTak AI** — End-of-studies project at TikTak PRO (2026). Fine-tuned TunBERT (91% accuracy) and GLiNER for Tunisian-dialect NLP and named-entity recognition.
-- **Rebbah AI** — Multi-agent conversational platform for e-commerce (2026).
+- **Rebbah AI** — Multi-agent conversational platform for e-commerce on Messenger and Instagram, in Tunisian Arabic (Derja) and French (2026). Follow-up to TikTak AI, built solo in Python (FastAPI, Django REST Framework).
 - **Availability** — Seeking a summer internship (July–August 2027). Open to part-time and freelance work.
 
 ## Selected work
 
 | Project | Description |
 |:--|:--|
-| [Rebbah_AI](https://github.com/BassemKallel/Rebbah_AI) | Multi-agent conversational platform for e-commerce |
+| [Rebbah_AI](https://github.com/BassemKallel/Rebbah_AI) | Multi-agent e-commerce assistant for Messenger and Instagram (Derja and French) |
 | [tiktak-nlp-lab](https://github.com/BassemKallel/tiktak-nlp-lab) | TunBERT fine-tuning for Tunisian dialect |
 | [tiktak-ner-lab](https://github.com/BassemKallel/tiktak-ner-lab) | Named-entity recognition experiments with GLiNER |
 | [Ai-MeetingAssistant](https://github.com/BassemKallel/Ai-MeetingAssistant) | AI assistant for meetings |
@@ -49,6 +49,7 @@ I design and build backends and AI agents: multi-agent systems, NLP for Tunisian
 
 **Backend**  
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Django REST Framework](https://img.shields.io/badge/Django%20REST-092E20?style=flat-square&logo=django&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 
 **Frontend**  
